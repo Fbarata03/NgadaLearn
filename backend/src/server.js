@@ -59,6 +59,7 @@ const ALLOWED_ORIGINS = [
   "https://fbarata03.github.io",
   "https://www.ngadalearn.pt",
   "https://ngadalearn.pt",
+  "https://ngadalearn-site.fbnex.com",
   ...(process.env.FRONTEND_URL ? [process.env.FRONTEND_URL] : []),
 ];
 

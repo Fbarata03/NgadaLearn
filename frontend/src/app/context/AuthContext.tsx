@@ -32,7 +32,7 @@ interface AuthContextType {
 /* ── Constantes ── */
 const TOKEN_KEY = "ngada_token";
 export const API_URL =
-  import.meta.env.VITE_API_URL || "https://ngadalearn-api.onrender.com";
+  import.meta.env.VITE_API_URL || "https://api.ngadalearn.pt";
 
 /* ── Helpers exportados (usados em Admin.tsx) ── */
 export function checkAccessActive(user: User): boolean {

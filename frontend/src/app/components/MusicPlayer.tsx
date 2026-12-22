@@ -44,7 +44,7 @@ interface LyricLine { id:number; en:string; pt:string; difficulty:Difficulty; }
 type LearnMode = "karaoke"|"quiz";
 
 /* ── Constantes ───────────────────────────────────────────────────── */
-const BACKEND   = import.meta.env.VITE_API_URL || "https://ngadalearn-api.onrender.com";
+const BACKEND   = import.meta.env.VITE_API_URL || "https://api.ngadalearn.pt";
 const EQ_CLS    = ["eq1","eq2","eq3","eq4","eq5"];
 const SUGGESTED = ["Ed Sheeran","Adele","Taylor Swift","Coldplay"];
 const SKIP_WORDS = new Set(["the","a","an","in","on","at","to","for","of","and","or","but","is","are","was","were","i","you","he","she","it","we","they","my","your","his","her","our","their","this","that","with","from","not","have","has","had","be","been","will","would","can","could","do","does","did","get","got","just","like","im","its","so","as","up","out","no","me","him","us","them","when","what","how","if","oh","yeah","dont","cant","wont","ill"]);

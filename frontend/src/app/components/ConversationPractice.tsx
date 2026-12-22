@@ -60,7 +60,7 @@ const ANIM = `
 /* ---------------------------------------------------------------
    Config
 --------------------------------------------------------------- */
-const BASE     = import.meta.env.VITE_API_URL || "https://ngadalearn-api.onrender.com";
+const BASE     = import.meta.env.VITE_API_URL || "https://api.ngadalearn.pt";
 const API_TTS  = (v: string) => `${BASE}/api/speak?voice=${v}`;
 const API_CHAT = `${BASE}/api/conversation`;
 

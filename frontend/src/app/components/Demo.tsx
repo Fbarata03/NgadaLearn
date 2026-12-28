@@ -66,7 +66,7 @@ export function Demo() {
           <div className="grid lg:grid-cols-3 gap-8">
 
             {/* ── Aula demo ── */}
-            <div className="lg:col-span-2 space-y-6">
+            <div className="min-w-0 lg:col-span-2 space-y-6">
               <div>
                 <span className="text-xs font-bold text-purple-600 uppercase tracking-wide">
                   Aula Gratuita · Módulo 1
@@ -150,7 +150,7 @@ export function Demo() {
                   <div className="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center flex-shrink-0">
                     <Headphones className="w-6 h-6" />
                   </div>
-                  <div className="flex-1">
+                  <div className="flex-1 min-w-0">
                     <p className="font-bold text-sm">NgadaFlow — Áudio com Nativo</p>
                     <p className="text-xs text-purple-200">
                       Ouça e repita: "Nice to meet you!"
@@ -182,7 +182,7 @@ export function Demo() {
                 <Link to="/subscribe">
                   <Button
                     size="lg"
-                    className="bg-white text-purple-700 hover:bg-purple-50 px-8 font-bold shadow-md"
+                    className="bg-white text-purple-700 hover:bg-purple-50 h-auto min-h-10 max-w-full whitespace-normal px-4 sm:px-8 font-bold shadow-md"
                   >
                     Garantir Acesso Completo — US$ 150
                   </Button>

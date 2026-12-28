@@ -379,7 +379,7 @@ function PaymentForm({
           </p>
           <p className="text-xs text-purple-500 mt-0.5">{isRenewal ? "30 dias renovados" : plan.note}</p>
         </div>
-        <div className="text-right">
+        <div className="text-right flex-shrink-0 whitespace-nowrap pl-3">
           <p className="text-2xl font-black text-purple-700">US$ {isRenewal ? "15" : plan.price}</p>
           <p className="text-[11px] text-gray-400">{isRenewal ? "≈ €14" : plan.id === "lifetime" ? "≈ €138" : "≈ €14/mês"}</p>
         </div>
@@ -684,7 +684,7 @@ export function Subscribe() {
         <div className="grid lg:grid-cols-5 gap-5 lg:gap-8">
 
           {/* ── Coluna principal ── */}
-          <div className="lg:col-span-3 space-y-4">
+          <div className="min-w-0 lg:col-span-3 space-y-4">
 
             {/* Título */}
             <div>
@@ -726,8 +726,8 @@ export function Subscribe() {
                         </div>
                         {/* Corpo */}
                         <div style={{ padding: "20px", background: active ? "#faf8ff" : "#fff" }}>
-                          <div style={{ display: "flex", alignItems: "flex-start", justifyContent: "space-between", gap: 16 }}>
-                            <div style={{ flex: 1 }}>
+                          <div style={{ display: "flex", flexWrap: "wrap", alignItems: "flex-start", justifyContent: "space-between", gap: 16 }}>
+                            <div style={{ flex: "1 1 200px", minWidth: 0 }}>
                               <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 6 }}>
                                 <div style={{
                                   width: 20, height: 20, borderRadius: "50%", border: `2px solid ${active ? "#7c3aed" : "#d1d5db"}`,
@@ -748,7 +748,7 @@ export function Subscribe() {
                               </div>
                             </div>
                             {/* Preço */}
-                            <div style={{ textAlign: "right", flexShrink: 0 }}>
+                            <div style={{ textAlign: "right", flexShrink: 0, marginLeft: "auto" }}>
                               <div style={{ fontSize: 13, color: "#d1d5db", textDecoration: "line-through" }}>US$ {p.priceOld}</div>
                               <div style={{ fontSize: 36, fontWeight: 900, color: "#7c3aed", lineHeight: 1.1 }}>US$ {p.price}</div>
                               <div style={{ fontSize: 11, color: "#9ca3af", marginTop: 2 }}>pagamento único</div>
@@ -816,7 +816,7 @@ export function Subscribe() {
                 {/* CTA */}
                 <div className="space-y-3 pt-1">
                   <Button size="lg" onClick={() => setStep("payment")}
-                    className="w-full h-14 text-base font-black rounded-2xl text-white transition-all"
+                    className="w-full h-auto min-h-14 whitespace-normal text-base font-black rounded-2xl text-white transition-all"
                     style={{
                       background: selectedPlan === "lifetime"
                         ? "linear-gradient(135deg,#7c3aed,#4f46e5)"
